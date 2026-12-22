@@ -16,7 +16,7 @@ config:
   strict: false
   actions:
     views.view.events:
-      simpleConfigUpdate:
+      setProperties:
         display:
           latest:
             id: latest
@@ -1475,7 +1475,7 @@ config:
       setViewsComponentStyleTheme:
         theme: default
     core.entity_form_display.node.event.default:
-      simpleConfigUpdate:
+      setProperties:
         content:
           body:
             type: text_textarea
