@@ -17,7 +17,7 @@
   "require": {
     "drupal/core": "^12",
     "drupal/selective_better_exposed_filters": "^4",
-    "drupal/webshare": "^2.0.0",
+    "drupal/webshare": "^2.1",
     "drupal/events": "^2.0",
     "drupal/varbase_components": "4.1.x-dev",
     "drupal/varbase_content_base": "1.1.x-dev",
