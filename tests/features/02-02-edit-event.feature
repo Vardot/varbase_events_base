@@ -12,7 +12,7 @@ Feature: Events Base - Editing an event
      When I go to "/node/add/event"
       And wait
       And I fill in "Title" with "Varbase Example Edit Event 73502 before"
-      And I set the event "When" date to "2027-04-02" and time "09:00:00"
+      And I set the event "When" date to "2036-04-02" and time "09:00:00"
       And I fill in "Location" with "Edit Hall, 6 Editor Road"
       And I save the event
      Then I should see "Varbase Example Edit Event 73502 before"

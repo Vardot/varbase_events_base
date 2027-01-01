@@ -34,21 +34,21 @@ One folder = one parallel CI job (matrix over `SUITE`).
   listing, Canvas templates).
 - The six per-role testing users from `cucumber.js` (`Content editor`,
   `Content admin`, `SEO admin`, `Site admin`, `Normal user`, `webmaster`).
-- The event fixture seeded (the listing / pager / filter / related scenarios use
+- The test content applied (the listing / pager / filter / related scenarios use
   it for deterministic result counts):
 
   ```bash
-  drush php:script tests/fixtures/seed-events.php
+  drush recipe tests/recipes/varbase_events_base_test_content
   ```
 
-  The seed is idempotent and creates 15 events titled `Varbase Example Event NN`
-  (8 Workshop, 7 Conference), all sharing the `Varbase Example Tag`, all published
-  with a future date — the scenarios isolate them with the "Search by" keyword,
-  so their counts do not depend on any other content on the site. Remove them
-  with:
+  It creates 15 events titled `Varbase Example Event NN` (8 Workshop,
+  7 Conference), all sharing the `Varbase Example Tag`, and two events for the
+  related list. All are published with a date in 2036. The scenarios isolate the
+  15 events with the "Search by" keyword, so their counts do not depend on any
+  other content on the site. Remove them with:
 
   ```bash
-  drush php:eval 'foreach(\Drupal::entityTypeManager()->getStorage("node")->loadByProperties(["type"=>"event"]) as $n){ if(strpos($n->label(),"Varbase Example Event")===0){$n->delete();} }'
+  drush php:eval 'foreach(\Drupal::entityTypeManager()->getStorage("node")->loadByProperties(["type"=>"event"]) as $n){ if(preg_match("/^Varbase (Example|Two Tags|Single) Event/", $n->label())){$n->delete();} }'
   ```
 
 ## Running
@@ -67,5 +67,5 @@ FEATURES="tests/features/03-01-events-listing.feature" \
 
 Feature files live flat in `tests/features/` (one recipe — no per-feature
 subfolders); the `NN-NN-` prefix keeps them ordered. CI installs a Varbase site
-that applies this recipe, seeds the users + fixture, and runs the whole suite —
+that applies this recipe, seeds the users and the test content, and runs the whole suite —
 see `.gitlab-ci.yml`.

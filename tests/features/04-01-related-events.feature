@@ -16,3 +16,23 @@ Feature: Events Base - Related events
      Then I should see "Events you may also like"
       And eventually I should see "Varbase Example Event 02" within 10 seconds
       And "a[href='/events/varbase-example-event-01']" should have a count of 0
+
+  # No other event has the first tag of this event. The second tag is the one of
+  # the example events, so the list has to read both.
+  @check @local @development @staging @production
+  Scenario: The Related events block reads all tags of an event
+    Given I am an anonymous user
+     When I go to "/events/varbase-two-tags-event"
+      And wait
+     Then I should see "Events you may also like"
+      And eventually I should see "Varbase Example Event 01" within 10 seconds
+
+  # No other event has the tag of this event, so the next events are shown.
+  @check @local @development @staging @production
+  Scenario: The Related events block shows the next events when no event is related
+    Given I am an anonymous user
+     When I go to "/events/varbase-single-event"
+      And wait
+     Then I should see "Events you may also like"
+      And eventually I should see "Varbase Example Event 01" within 10 seconds
+      And "a[href='/events/varbase-single-event']" should have a count of 0

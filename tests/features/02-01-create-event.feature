@@ -19,13 +19,13 @@ Feature: Events Base - Authoring an event
      When I go to "/node/add/event"
       And wait
       And I fill in "Title" with "Varbase Example Authoring Event 73501"
-      And I set the event "When" date to "2027-03-18" and time "10:00:00"
+      And I set the event "When" date to "2036-03-18" and time "10:00:00"
       And I fill in "Location" with "Authoring Hall, 5 Editor Road"
       And I fill in "Description" with "Short summary for the authoring test event 73501."
       And I fill in "Type" with "Workshop"
       And I save the event
      Then I should see "Varbase Example Authoring Event 73501"
-      And I should see "Mar 18, 2027"
+      And I should see "Mar 18, 2036"
       And I should see "Authoring Hall, 5 Editor Road"
      When I delete the event I am viewing
      Then I should see "has been deleted"

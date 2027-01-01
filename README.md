@@ -23,7 +23,8 @@ actions, the same way it already repoints the Blog view.
   event is built the way a blog post is.
 - An **events listing**: two columns of cards, twelve to a page, a full pager, a result summary, and
   exposed filters for keyword, Type and Industry.
-- A **Related events** display: the same Industry as the event being read, that event excluded.
+- A **Related events** display: events that share an Industry with the event being read, that event
+  excluded, or the next events when none does.
 - **Drupal Canvas templates**: a content template for the event page (title, date and location, body,
   related events) and a card template for the listings, plus a VMI card view display.
 
