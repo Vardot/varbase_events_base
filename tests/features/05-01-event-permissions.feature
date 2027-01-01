@@ -41,7 +41,7 @@ Feature: Events Base - Event permissions
      When I go to "/node/add/event"
       And wait
       And I fill in "Title" with "Varbase Example Permission Event 73505"
-      And I set the event "When" date to "2027-06-10" and time "08:30:00"
+      And I set the event "When" date to "2036-06-10" and time "08:30:00"
       And I fill in "Location" with "Permission Hall, 8 Editor Road"
       And I save the event
      Then I should see "Varbase Example Permission Event 73505"

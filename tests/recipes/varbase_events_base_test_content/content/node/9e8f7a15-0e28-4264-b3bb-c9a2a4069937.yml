@@ -59,8 +59,8 @@ default:
       entity: b8c6091a-761e-40cf-a930-8938dd26456c
   field_when:
     -
-      value: 1800342000
-      end_value: 1800345600
+      value: 2084338800
+      end_value: 2084342400
       duration: 60
       rrule: 0
       rrule_index: 0
