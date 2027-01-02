@@ -29,3 +29,23 @@ Feature: Events Base - Authoring an event
       And I should see "Authoring Hall, 5 Editor Road"
      When I delete the event I am viewing
      Then I should see "has been deleted"
+
+  # Events follow the editorial workflow, like the other content types.
+  @check @local @development @staging @production
+  Scenario: A new event can stay a draft
+    Given I am a logged in user with the "Content editor" user
+     When I go to "/node/add/event"
+      And wait
+      And I fill in "Title" with "Varbase Example Draft Event 73506"
+      And I set the event "When" date to "2036-07-10" and time "09:00:00"
+      And I fill in "Location" with "Draft Hall, 6 Editor Road"
+      And I select "Draft" from "Save as"
+      And I save the event
+     Then I should see "Varbase Example Draft Event 73506"
+     When I go to "/events?search=73506"
+      And wait
+     Then I should not see "Varbase Example Draft Event 73506"
+     When I go back
+      And wait
+      And I delete the event I am viewing
+     Then I should see "has been deleted"

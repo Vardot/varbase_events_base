@@ -2188,3 +2188,6 @@ config:
       - access_unpublished node event
       - access_unpublished taxonomy_term event_categories
       - access_unpublished taxonomy_term tags
+    workflows.workflow.varbase_editorial_workflow:
+      addNodeTypes:
+      - event
