@@ -16,13 +16,12 @@ actions, the same way it already repoints the Blog view.
 ## What it gives you
 
 - The **Event** content type from the Events recipe, with a smart date (When).
-- **Type** and **Industry** taxonomy fields, so the listing can be filtered. Type comes from an Event
-  Categories vocabulary; Industry reuses the shared Tags vocabulary, exactly as Blog exposes Type and
-  Industry on its own listing.
+- **Type** and **Industry** taxonomy fields. Type comes from an Event Categories vocabulary, so the
+  listing can be filtered by it; Industry reuses the shared Tags vocabulary.
 - A **Location** field, and the **Description** and **Featured image** fields Blog also carries, so an
   event is built the way a blog post is.
 - An **events listing**: two columns of cards, twelve to a page, a full pager, a result summary, and
-  exposed filters for keyword, Type and Industry.
+  exposed filters for keyword and Type.
 - A **Related events** display: events that share an Industry with the event being read, that event
   excluded, or the next events when none does.
 - **Drupal Canvas templates**: a content template for the event page (title, date and location, body,

@@ -370,7 +370,9 @@ config:
                   validate_options: {}
                   break_phrase: false
                   not: true
+              empty: {}
               defaults:
+                empty: false
                 arguments: false
                 title: false
                 pager: false
@@ -544,7 +546,20 @@ config:
               cache:
                 type: tag
                 options: {}
-              empty: {}
+              empty:
+                area:
+                  id: area
+                  table: views
+                  field: area
+                  relationship: none
+                  group_type: group
+                  admin_label: ''
+                  plugin_id: text
+                  empty: true
+                  content:
+                    value: '<p>No events match. Change or reset the filters.</p>'
+                    format: full_html
+                  tokenize: false
               sorts:
                 field_when_value:
                   id: field_when_value
@@ -1417,7 +1432,9 @@ config:
                 operator: AND
                 groups:
                   1: AND
+              empty: {}
               defaults:
+                empty: false
                 title: false
                 sorts: false
                 filters: false
