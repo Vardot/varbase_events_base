@@ -2118,6 +2118,16 @@ config:
               views_label: ''
               items_per_page: 2
               exposed: {}
+    user.role.anonymous:
+      grantPermissions:
+      - access_unpublished node event
+      - access_unpublished taxonomy_term event_categories
+      - access_unpublished taxonomy_term tags
+    user.role.authenticated:
+      grantPermissions:
+      - access_unpublished node event
+      - access_unpublished taxonomy_term event_categories
+      - access_unpublished taxonomy_term tags
     user.role.content_editor:
       grantPermissions:
       - create event content
