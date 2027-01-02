@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.10] - 2027-01-02
+### Added
+- Events follow the editorial workflow. New events start as a draft
+  ([#3639161](https://git.drupalcode.org/project/varbase_events_base/-/work_items/3639161)).
+- Add structured data for events
+  ([#3639163](https://git.drupalcode.org/project/varbase_events_base/-/work_items/3639163)).
+
+### Fixed
+- Related events: read all tags, and show the next events when nothing is related. Existing sites keep their
+  view
+  ([#3639160](https://git.drupalcode.org/project/varbase_events_base/-/work_items/3639160)).
+- Add a text for the list of events when nothing matches the filters
+  ([#3639162](https://git.drupalcode.org/project/varbase_events_base/-/work_items/3639162)).
+- Fix the preview link of a draft event. For new sites. On an existing site, give Anonymous and
+  Authenticated the permission "Access unpublished" for this content
+  ([#3639165](https://git.drupalcode.org/project/varbase_events_base/-/work_items/3639165)).
+
+### Changed
+- Require the newest releases of the Varbase recipes.
+
 ## [1.0.9] - 2027-01-01
 ### Fixed
 - List every event once, in the language of the page
@@ -134,7 +154,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   constraints (`~4.0.0` / `~1.0.0`).
 - Update the version badge to `1.0.0-alpha1` in `README.md`.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.9...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.10...1.0.x
+[1.0.10]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.9...1.0.10
 [1.0.9]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.7...1.0.8
 [1.0.7]: https://git.drupalcode.org/project/varbase_events_base/-/compare/1.0.6...1.0.7
