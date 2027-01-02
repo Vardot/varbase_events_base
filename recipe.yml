@@ -12,6 +12,7 @@ install:
 - selective_better_exposed_filters
 - webshare
 - smart_date
+- schema_event
 config:
   strict: false
   actions:
